@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "29655581850",
+    "project_id": "careerlens-67ef3",
+    "storage_bucket": "careerlens-67ef3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29655581850:android:e5777220aa6a6592b70b23",
+        "android_client_info": {
+          "package_name": "com.example.careerlens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9_T33vPoXwnMA3HwjZ7xzsV1DiJW0KO0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
