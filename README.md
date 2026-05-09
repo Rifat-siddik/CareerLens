@@ -3,20 +3,31 @@
 **CareerLens** is a Flutter-based tool using a custom-trained **ML &amp; NLP pipeline** to analyze resumes. It features automated PDF parsing, category classification, and ATS scoring via a model trained on Scikit-learn/TensorFlow. Optimized for mobile, it offers intelligent skill-gap insights, bridging the gap between candidates and recruiters.
 =======
 # careerlens
-
 A new Flutter project.
 
-## Getting Started
+=======
+# CareerLens - Custom ML-Driven Resume Analytics Engine
 
-This project is a starting point for a Flutter application.
+CareerLens is a high-performance Flutter application designed to automate resume screening using a custom-trained Machine Learning & NLP pipeline. Unlike generic wrappers, it utilizes a proprietary model trained on diverse datasets to provide precise ATS scoring, category classification, and skill-gap analysis.
 
-A few resources to get you started if this is your first Flutter project:
+## 🚀 Key Features
+* **Automated PDF Parsing:** Extracts and cleans text from resumes instantly.
+* **Category Classification:** Identifies job roles based on resume content.
+* **ATS Scoring:** Evaluates documents using a custom-trained ML pipeline.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## 🛠 Technical Architecture
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> f4f21c2 (First commit)
+### 📊 Dataset & Pre-processing
+* **Source:** Curated a diverse dataset of 5,000+ resumes from Kaggle and Mendeley.
+* **Cleaning:** Used Python with NLTK for text normalization, removing stopwords, and noise reduction.
+* **Conversion:** Developed a custom pipeline to convert raw PDF/JSON data into structured CSV format for training.
+
+### 🧠 Model Architecture & Training
+* **Core Engine:** Built using a Custom Convolutional Neural Network (CNN) tailored for NLP tasks.
+* **Framework:** Developed and trained using TensorFlow and Keras.
+* **Optimization:** Converted the trained model to TensorFlow Lite (TFLite) for high-performance on-device inference.
+
+### ☁️ Backend & Cloud Integration
+* **Authentication:** Implemented secure user sign-in/up using Firebase Auth.
+* **Database:** Utilized Cloud Firestore for real-time storage of user profiles and scan history.
+* **Hosting:** The TFLite model is hosted via Firebase ML to ensure the app remains lightweight and receives dynamic updates.
