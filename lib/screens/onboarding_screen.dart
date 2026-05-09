@@ -20,8 +20,8 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
       "icon": "📄"
     },
     {
-      "title": "AI Powered Analysis",
-      "desc": "গুগল জেমিনি এআই আপনার রিজিউম পড়ে সঠিক স্কোর ও ফিডব্যাক দেবে।",
+      "title": "Custom ML Insights",
+      "desc": "আমাদের কাস্টম-ট্রেইনড ইঞ্জিন আপনার রেজ্যুমে যাচাই করে নিখুঁত ইন্ডাস্ট্রি-স্ট্যান্ডার্ড ফিডব্যাক নিশ্চিত করবে।",
       "icon": "🤖"
     },
     {
@@ -63,7 +63,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                   const SizedBox(height: 40),
                   Text(
                     onboardingData[index]["title"]!,
-                    style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Colors.blueAccent),
+                    style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Colors.indigoAccent),
                     textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 20),
@@ -108,7 +108,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                       _controller.nextPage(duration: const Duration(milliseconds: 500), curve: Curves.ease);
                     }
                   },
-                  icon: Icon(_currentPage == 2 ? Icons.check_circle : Icons.arrow_forward, size: 40, color: Colors.blueAccent),
+                  icon: Icon(_currentPage == 2 ? Icons.check_circle : Icons.arrow_forward, size: 40, color: Colors.indigoAccent),
                 ),
               ],
             ),

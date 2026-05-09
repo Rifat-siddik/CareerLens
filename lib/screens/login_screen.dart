@@ -58,7 +58,7 @@ class _LoginScreenState extends State<LoginScreen> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const Text("Welcome Back!",
-                style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.blueAccent)),
+                style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold, color: Colors.indigoAccent)),
             const Text("লগইন করে আপনার প্রোফাইল এক্সেস করুন",
                 style: TextStyle(fontSize: 16, color: Colors.grey)),
 
@@ -100,7 +100,7 @@ class _LoginScreenState extends State<LoginScreen> {
               height: 55,
               child: ElevatedButton(
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: Colors.blueAccent,
+                  backgroundColor: Colors.indigoAccent,
                   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                 ),
                 onPressed: _isLoading ? null : _handleLogin, // লোডিং অবস্থায় বাটন অফ থাকবে
@@ -123,7 +123,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     text: "Don't have an account? ",
                     style: TextStyle(color: Colors.black),
                     children: [
-                      TextSpan(text: "Sign Up", style: TextStyle(color: Colors.blueAccent, fontWeight: FontWeight.bold)),
+                      TextSpan(text: "Sign Up", style: TextStyle(color: Colors.indigoAccent, fontWeight: FontWeight.bold)),
                     ],
                   ),
                 ),

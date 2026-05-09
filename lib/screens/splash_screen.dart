@@ -59,12 +59,12 @@ class _SplashScreenState extends State<SplashScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       // ব্যাকগ্রাউন্ড কালার নীল দেওয়া আছে যাতে ব্ল্যাক স্ক্রিন না আসে
-      backgroundColor: Colors.blueAccent,
+      backgroundColor: Colors.indigoAccent,
       body: Container(
         width: double.infinity,
         height: double.infinity,
         decoration: const BoxDecoration(
-          color: Colors.blueAccent, // নিশ্চিত করার জন্য আবার দেওয়া হলো
+          color: Colors.indigoAccent, // নিশ্চিত করার জন্য আবার দেওয়া হলো
         ),
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -82,7 +82,7 @@ class _SplashScreenState extends State<SplashScreen> {
             ),
             const SizedBox(height: 20),
             const Text(
-              "CareerLens AI",
+              "CareerLens",
               style: TextStyle(
                 color: Colors.white,
                 fontSize: 28,

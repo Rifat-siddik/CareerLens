@@ -109,7 +109,7 @@ class _SignupScreenState extends State<SignupScreen> {
                 style: TextStyle(
                   fontSize: 32,
                   fontWeight: FontWeight.bold,
-                  color: Colors.blueAccent,
+                  color: Colors.indigoAccent,
                 ),
               ),
               const SizedBox(height: 10),
@@ -146,7 +146,7 @@ class _SignupScreenState extends State<SignupScreen> {
                 height: 55,
                 child: ElevatedButton(
                   style: ElevatedButton.styleFrom(
-                    backgroundColor: Colors.blueAccent,
+                    backgroundColor: Colors.indigoAccent,
                     foregroundColor: Colors.white,
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(15),
@@ -185,7 +185,7 @@ class _SignupScreenState extends State<SignupScreen> {
                 children: [
                   _socialIcon(Icons.g_mobiledata, Colors.red),
                   const SizedBox(width: 20),
-                  _socialIcon(Icons.facebook, Colors.blue),
+                  _socialIcon(Icons.facebook, Colors.indigoAccent),
                 ],
               ),
               const SizedBox(height: 20),
@@ -209,7 +209,7 @@ class _SignupScreenState extends State<SignupScreen> {
       keyboardType: keyboardType,
       decoration: InputDecoration(
         labelText: label,
-        prefixIcon: Icon(icon, color: Colors.blueAccent),
+        prefixIcon: Icon(icon, color: Colors.indigoAccent),
         filled: true,
         fillColor: Colors.blue.withOpacity(0.05),
         contentPadding: const EdgeInsets.symmetric(vertical: 18),
@@ -219,7 +219,7 @@ class _SignupScreenState extends State<SignupScreen> {
         ),
         focusedBorder: OutlineInputBorder(
           borderRadius: BorderRadius.circular(15),
-          borderSide: const BorderSide(color: Colors.blueAccent, width: 1),
+          borderSide: const BorderSide(color: Colors.indigoAccent, width: 1),
         ),
       ),
     );
